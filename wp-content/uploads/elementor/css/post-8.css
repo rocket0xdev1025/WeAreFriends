@@ -1,0 +1,24 @@
+.elementor-8 .elementor-element.elementor-element-4d930d9 {
+  --display: flex;
+  --flex-direction: column;
+  --container-widget-width: 100%;
+  --container-widget-height: initial;
+  --container-widget-flex-grow: 0;
+  --container-widget-align-self: initial;
+  --flex-wrap-mobile: wrap;
+  --background-transition: 0.3s;
+  --padding-top: 0px;
+  --padding-bottom: 0px;
+  --padding-left: 0px;
+  --padding-right: 0px;
+}
+.elementor-8 .elementor-element.elementor-element-4d930d9,
+.elementor-8 .elementor-element.elementor-element-4d930d9::before {
+  --border-transition: 0.3s;
+}
+.elementor-8
+  .elementor-element.elementor-element-3f273c1
+  > .elementor-widget-container {
+  margin: 0px 0px 0px 0px;
+  padding: 0px 0px 0px 0px;
+}
